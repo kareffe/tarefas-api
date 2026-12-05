@@ -130,14 +130,6 @@ src/main/java/com/example/tarefas
 └── service       # regras de negócio
 ```
 
-## Próximos passos
-
-- [ ] Autenticação e autorização com Spring Security e JWT
-- [ ] Migrations do banco com Flyway
-- [ ] Paginação e ordenação na listagem
-- [ ] Dockerfile para a aplicação
-- [ ] Deploy
-
 ## Autor
 
 **Kauan Reis Fernandes**

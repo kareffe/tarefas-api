@@ -91,21 +91,15 @@ POST /api/tarefas
 
    No Windows (cmd): `copy .env.example .env`
 
-3. Suba o banco de dados:
+3. Suba tudo com Docker Compose (banco + aplicação):
 
    ```bash
-   docker compose up -d
+   docker compose up --build
    ```
 
-4. Execute a aplicação (a partir da raiz do projeto):
+4. Acesse a documentação em: <http://localhost:8080/swagger-ui.html>
 
-   ```bash
-   ./mvnw spring-boot:run
-   ```
-
-   No Windows (cmd): `mvnw spring-boot:run`
-
-5. Acesse a documentação em: <http://localhost:8080/swagger-ui.html>
+Para desenvolver pela IDE, suba só o banco (`docker compose up -d postgres`) e rode a aplicação com `./mvnw spring-boot:run`.
 
 ## Testes
 
